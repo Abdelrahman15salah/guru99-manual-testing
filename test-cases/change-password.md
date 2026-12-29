@@ -13,7 +13,7 @@
 | [TC_CP_007](#tc_cp_007) | Verify the new password contains 1 special character at least | T100 | High | Passed | - |
 | [TC_CP_008](#tc_cp_008) | Verify the change password work | - | High | Passed | - |
 | [TC_CP_009](#tc_cp_009) | Verify password doesn't change when the new password doesn't match the confirm password | T103 | High | Passed | - |
-| [TC_CP_010](#tc_cp_010) | Verify password doesn't change when the new password match the old password | T103 | High | Failed | - |
+| [TC_CP_010](#tc_cp_010) | Verify password doesn't change when the new password match the old password | T103 | High | Failed | BUG-090 |
 | [TC_CP_011](#tc_cp_011) | Verify password doesn't change when the old password match the account password | F37 | High | Passed | - |
 
 ## TC-CP-001
@@ -175,6 +175,7 @@
 | Actual result, V3 | User got a pop-up message that password was changed successfully and be logged out and able to login again with the new password |
 | Severity | High |
 | Status | Failed |
+| Bug report | BUG-090 |
 
 ## TC_CP_011
 

@@ -15,13 +15,13 @@
 | [TC-CS-009](#tc-cs-009) | Verify that the Number of Transaction can't be blank in the Customized Statement form | T40 | Medium | Failed | BUG-053 |
 | [TC-CS-010](#tc-cs-010) | Verify that Number of Transaction in the Customized Statement form doesn't include special characters | T39 | Medium | Passed | - |
 | [TC-CS-011](#tc-cs-011) | Verify that Number of Transaction in the Customized Statement form doesn't include characters | T41 | Medium | Passed | - |
-| [TC-CS-012](#tc-cs-012) | Verify successful statement generation with valid data | General | Medium | Failed | BUG-054 |
+| [TC-CS-012](#tc-cs-012) | Verify successful statement generation with valid data | General | High | Failed | BUG-054 |
 | [TC-CS-013](#tc-cs-013) | Verify error message when entering invalid Account Number | F39 | Medium | Failed | BUG-055 |
 | [TC-CS-014](#tc-cs-014) | Verify error message when From Date is greater than To Date | F40 | Medium | Failed | BUG-056 |
 | [TC-CS-015](#tc-cs-015) | Verify Transaction Filtering by Date | General | High | Failed | BUG-057 |
 | [TC-CS-016](#tc-cs-016) | Verify Reset button clears all entered fields in Customized Statement form | 3.1 Front End Details | High | Passed | - |
-| [TC-CS-017](#tc-cs-017) | Verify Customized Statement transaction filtering by Amount Lower Limit | General | High | Failed | - |
-| [TC-CS-018](#tc-cs-018) | Verify Customized Statement limits displayed transactions to Number of Transaction | General | High | Failed | - |
+| [TC-CS-017](#tc-cs-017) | Verify Customized Statement transaction filtering by Amount Lower Limit | General | High | Failed | BUG-054 |
+| [TC-CS-018](#tc-cs-018) | Verify Customized Statement limits displayed transactions to Number of Transaction | General | High | Failed | BUG-054 |
 
 ## TC-CS-001
 
@@ -112,7 +112,7 @@
 | Expected result | System should display error message (You need to enter the Amount Lower Limit) |
 | Actual result, V2 | System navigates the user to a white page |
 | Actual result, V3 | System navigates the user to a white page |
-| Severity | Low |
+| Severity | Medium |
 | Status | Failed |
 | Bug report | BUG-052 |
 
@@ -209,7 +209,7 @@
 | Expected result | Form submits successfully and navigates to the statement page showing up to 10 transactions between Jan 1, 2026, and Jan 31, 2026 with amounts more than 100 |
 | Actual result, V2 | System navigates the user to a white page |
 | Actual result, V3 | System navigates the user to a white page |
-| Severity | Low |
+| Severity | High |
 | Status | Failed |
 | Bug report | BUG-054 |
 
@@ -226,7 +226,7 @@
 | Expected result | System should display error message (Invalid Account Number) |
 | Actual result, V2 | System navigates the user to a white page |
 | Actual result, V3 | System navigates the user to a white page |
-| Severity | Low |
+| Severity | Medium |
 | Status | Failed |
 | Bug report | BUG-055 |
 
@@ -243,7 +243,7 @@
 | Expected result | System should display error message |
 | Actual result, V2 | System navigates the user to a white page |
 | Actual result, V3 | System navigates the user to a white page |
-| Severity | Low |
+| Severity | Medium |
 | Status | Failed |
 | Bug report | BUG-056 |
 
@@ -295,6 +295,7 @@
 | Actual result, V3 | System navigates the user to a white page |
 | Severity | High |
 | Status | Failed |
+| Bug report | BUG-054 |
 
 ## TC-CS-018
 
@@ -311,3 +312,4 @@
 | Actual result, V3 | System navigates the user to a white page |
 | Severity | Medium |
 | Status | Failed |
+| Bug report | BUG-054 |
