@@ -1,20 +1,21 @@
 # Bug reports
 
-11 bugs reported by Abdelrahman Salah on the Guru99 demo bank.
+12 bugs reported by Abdelrahman Salah on the Guru99 demo bank.
 
 | ID | Module | Summary | Priority | Severity | Status | Test case |
 |---|---|---|---|---|---|---|
 | [BUG-048](#bug-048) | Edit Account (Manager) | System navigate me to a not working page | High | High | New | TC-EA-007 |
 | [BUG-049](#bug-049) | Edit Account (Manager) | System navigate me to a not working page | High | High | New | TC-EA-008 |
 | [BUG-050](#bug-050) | Change Password (customer) | The Change Password doesn't exist in the side bar | High | High | Closed | TC-CP-001 |
-| [BUG-051](#bug-051) | Customized statement (manager) | Field is labelled Minimum Transaction Value instead of Amount Lower Limit | High | High | New | TC-CS-002 |
-| [BUG-052](#bug-052) | Customized statement (manager) | System navigates the user to a white page | Medium | Low | New | TC-CS-006 |
+| [BUG-051](#bug-051) | Customized statement (manager) | Field is labelled Minimum Transaction Value instead of Amount Lower Limit | Medium | Low | New | TC-CS-002 |
+| [BUG-052](#bug-052) | Customized statement (manager) | System navigates the user to a white page | Medium | Medium | New | TC-CS-006 |
 | [BUG-053](#bug-053) | Customized statement (manager) | System displayed error message (fill all fields) | Medium | Low | New | TC-CS-009 |
-| [BUG-054](#bug-054) | Customized statement (manager) | System navigates the user to a white page | Medium | Low | New | TC-CS-012 |
-| [BUG-055](#bug-055) | Customized statement (manager) | System navigates the user to a white page | Medium | Low | New | TC-CS-013 |
-| [BUG-056](#bug-056) | Customized statement (manager) | System navigates the user to a white page | Medium | Low | New | TC-CS-014 |
+| [BUG-054](#bug-054) | Customized statement (manager) | System navigates the user to a white page | High | High | New | TC-CS-012 |
+| [BUG-055](#bug-055) | Customized statement (manager) | System navigates the user to a white page | Medium | Medium | New | TC-CS-013 |
+| [BUG-056](#bug-056) | Customized statement (manager) | System navigates the user to a white page | Medium | Medium | New | TC-CS-014 |
 | [BUG-057](#bug-057) | Customized statement (manager) | System navigates the user to a white page | High | High | New | TC-CS-015 |
-| [BUG-065](#bug-065) | Change Password (customer) | The tab exists and works but there is space missing in ChangePassword | High | High | New | TC-CP-001 |
+| [BUG-065](#bug-065) | Change Password (customer) | The tab exists and works but there is space missing in ChangePassword | Low | Low | New | TC-CP-001 |
+| [BUG-090](#bug-090) | Change Password (customer) | A pop-up says the password was changed successfully, and the user is logged out | Medium | Medium | New | TC_CP_010 |
 
 ## BUG-048
 
@@ -88,8 +89,8 @@
 | Steps | 1-Click the Customized Statement tab on the sidebar<br>2- Observe the fields |
 | Expected result | The user should see<br>Account No<br>From Date<br>To Date<br>Amount Lower Limit<br>Number Of Transaction<br>Submit<br>Reset<br>Fields in the tab |
 | Actual result | The Customized Statement fields these exists<br>Account No<br>From Date<br>to date<br>Minimum Transaction Value<br>Number of Transaction |
-| Priority | High |
-| Severity | High |
+| Priority | Medium |
+| Severity | Low |
 | Status | New |
 | Found in | V2 |
 | Reported | 2026-11-08 |
@@ -109,7 +110,7 @@
 | Expected result | System should display error message (You need to enter the Amount Lower Limit) |
 | Actual result | System navigates the user to a white page |
 | Priority | Medium |
-| Severity | Low |
+| Severity | Medium |
 | Status | New |
 | Found in | V2 |
 | Reported | 2026-11-08 |
@@ -147,8 +148,8 @@
 | Test data | Account No: 123<br>From Date: 01/01/2026<br>To Date: 31/01/2026<br>Amount Lower Limit: 100<br>Number of Transaction: 10 |
 | Expected result | Form submits successfully and navigates to the statement page showing up to 10 transactions between Jan 1, 2026, and Jan 31, 2026 with amounts more than 100 |
 | Actual result | System navigates the user to a white page |
-| Priority | Medium |
-| Severity | Low |
+| Priority | High |
+| Severity | High |
 | Status | New |
 | Found in | V2 |
 | Reported | 2026-11-08 |
@@ -167,7 +168,7 @@
 | Expected result | System should display error message (Invalid Account Number) |
 | Actual result | System navigates the user to a white page |
 | Priority | Medium |
-| Severity | Low |
+| Severity | Medium |
 | Status | New |
 | Found in | V2 |
 | Reported | 2026-11-08 |
@@ -186,7 +187,7 @@
 | Expected result | System should display error message |
 | Actual result | System navigates the user to a white page |
 | Priority | Medium |
-| Severity | Low |
+| Severity | Medium |
 | Status | New |
 | Found in | V2 |
 | Reported | 2026-11-08 |
@@ -223,11 +224,30 @@
 | Test data | The Change Password should exist in the side bar and when clicked navigates the user to the Change Password tab |
 | Expected result | The tab exists and works and correctly spelled |
 | Actual result | The tab exists and works but there is space missing in ChangePassword |
-| Priority | High |
-| Severity | High |
+| Priority | Low |
+| Severity | Low |
 | Status | New |
 | Found in | V4 |
 | Reported | 2026-11-09 |
 | Test case | TC-CP-001 |
 
 ![BUG-065 screenshot](screenshots/BUG-065.png)
+
+## BUG-090
+
+**Change Password accepts the current password as the new password**
+
+| Field | Details |
+|---|---|
+| Module | Change Password (customer) |
+| Precondition | User is logged in as a customer and is on the Change Password page |
+| Steps | 1- Enter the current password in Old Password<br>2- Enter the same password in New Password<br>3- Enter the same password in Confirm Password<br>4- Click Submit |
+| Test data | Old Password = Pass1234@<br>New Password = Pass1234@<br>Confirm Password = Pass1234@ |
+| Expected result | An error message says the new password matches the old password, and the password is not changed |
+| Actual result | A pop-up says the password was changed successfully, and the user is logged out |
+| Priority | Medium |
+| Severity | Medium |
+| Status | New |
+| Found in | V3 |
+| Reported | 2026-12-30 |
+| Test case | TC_CP_010 |
