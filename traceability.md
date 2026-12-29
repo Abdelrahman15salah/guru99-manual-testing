@@ -24,7 +24,7 @@ Built from the requirement ID recorded on each of my test cases. "Not recorded" 
 | T102 | TC_CP_005 | - |
 | T99 | TC_CP_006 | - |
 | T100 | TC_CP_007 | - |
-| T103 | TC_CP_009, TC_CP_010 | - |
+| T103 | TC_CP_009, TC_CP_010 | BUG-090 |
 | F37 | TC_CP_011 | - |
 
 ## Customized Statement (Manager)
